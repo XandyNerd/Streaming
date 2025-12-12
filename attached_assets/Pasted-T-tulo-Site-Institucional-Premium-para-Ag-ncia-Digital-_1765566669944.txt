@@ -1,0 +1,176 @@
+Título: Site Institucional Premium para Agência Digital — prontX
+
+Descrição Completa do Projeto:
+
+Crie um website institucional moderno, premium e impactante para a empresa prontX, especializada em:
+
+Desenvolvimento de sites profissionais
+
+Criação de aplicativos mobile
+
+Automações de WhatsApp
+
+Integrações entre sistemas
+
+Projetos sob medida para diversos nichos
+
+O objetivo do site é transmitir confiança imediata, sensação de empresa sólida, tecnologia avançada e design UAU digno de grandes agências.
+
+🎨 Diretrizes Visuais (muito importantes)
+
+Estilo: Futurista sofisticado + minimalista elegante
+
+Cores:
+
+Primária: Azul elétrico (#296CFF) OU roxo neon (#7B3FFF)
+
+Secundárias: Preto carbono (#0E0E0F), cinza titânio (#1A1A1C), branco puro (#FFFFFF)
+
+Tipografia:
+
+Títulos: Fonte bold futurista (Ex: Space Grotesk, Inter Tight, Montserrat Alt)
+
+Texto: Sem serifa, limpa e profissional
+
+Efeitos visuais:
+
+Micro animações suaves
+
+Luzes de neon discretas
+
+Elementos 3D leves
+
+Glassmorphism em seções chave
+
+Gradientes tecnológicos
+
+📌 Estrutura Ideal do Site (páginas + blocos)
+1️⃣ Home — página UAU
+
+Hero extremamente forte:
+
+Background premium animado (diagrama 3D, partículas, linhas tech)
+
+Título: “Transformamos Ideias em Tecnologia Real”
+
+Subtítulo: “Sites, Apps e Automações com performance e inteligência.”
+
+Botões: Solicitar Orçamento + Ver Portfólio
+
+Seção “Por que a prontX?”
+
+4 pilares: Velocidade, Qualidade, Experiência, Tecnologia
+
+Seção Portfólio (Cards premium animados)
+
+Seção Serviços (cada card com ícone futurista)
+
+Depoimentos com foto
+
+Logos dos clientes/parceiros
+
+CTA final impactante
+
+2️⃣ Portfólio
+
+Design estilo Dribbble + Behance
+
+Grid elegante com animações ao passar o mouse
+
+Cada card abre um projeto detalhado:
+
+Problema
+
+Solução
+
+Tecnologias usadas
+
+Resultado
+
+3️⃣ Serviços
+
+Liste serviços com visual de alta tecnologia:
+
+Sites profissionais
+
+Aplicativos mobile
+
+Sistemas personalizados
+
+Automações de WhatsApp
+
+Integração entre APIs, sites e apps
+
+Consultoria e desenvolvimento sob demanda
+
+Cada card deve ter animação, ícone 3D e descrição curta.
+
+4️⃣ Página Sobre
+
+História da prontX
+
+Valores
+
+Missão
+
+Foto da equipe (ou placeholders)
+
+Linha do tempo da empresa
+
+Mapa mental de habilidades
+
+5️⃣ Contato
+
+Formulário limpo e elegante
+
+CTA forte
+
+WhatsApp com botão fixo
+
+FAQ inteligente
+
+Opção de agendar reunião
+
+📲 Diretrizes de UX
+
+Mobile-first totalmente otimizado
+
+Navegação limpa e objetiva
+
+Call-to-actions claros
+
+Velocidade como prioridade
+
+Conteúdo direto e convincente
+
+🧠 Tom da Marca prontX
+
+Inovadora
+
+Confiável
+
+Técnica
+
+Rápida
+
+Profissional
+
+Próxima do cliente
+
+Use textos profissionais, diretos, bem estruturados, com foco em conversão.
+
+💡 Extras importantes
+
+Incluir elementos que reforçam autoridade:
+
+Selos de confiança
+
+Métricas animadas (ex: +150 projetos, +40 empresas atendidas)
+
+Trechos de código estilizados como visual tech
+
+Ilustrações ou mockups 3D de site/app
+
+✅ RESULTADO ESPERADO
+
+Um site impressionante, moderno, visualmente marcante e extremamente profissional, capaz de gerar confiança instantânea e atrair clientes de todos os nichos.
